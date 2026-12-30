@@ -104,10 +104,8 @@
       <br />
     </p>
     <p>
-      Unsere vollständige Datenschutzerklärung finden Sie <a
-        href={resolve('/datenschutzerklaerung')}>
-        hier
-      </a>
+      Unsere vollständige Datenschutzerklärung finden Sie
+      <a href={resolve('datenschutzerklaerung')}>hier</a>
       .
     </p>
     <br />

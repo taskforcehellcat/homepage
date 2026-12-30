@@ -144,8 +144,8 @@
 
   <footer>
     <span>© 2023 Task Force Hellcat</span>
-    <a href={resolve('/impressum')}>Impressum</a>
-    <a href={resolve('/datenschutzerklaerung')}>Datenschutzerklärung</a>
+    <a href={resolve('impressum')}>Impressum</a>
+    <a href={resolve('datenschutzerklaerung')}>Datenschutzerklärung</a>
   </footer>
 </main>
 
